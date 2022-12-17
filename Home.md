@@ -5,6 +5,8 @@ Every bug that has to do with balls noclipping and weird gravity behavior is tot
 WASD to move around
 
 Q/E to rotate
+
+Numpad Enter to go to the credits
 ## Will there be more levels?
 Yes. Now stop asking.
 ## Can I have mod?
