@@ -14,5 +14,9 @@ No.
 ## Will this game be available to play in Android/iPhone?
 Probably yes, but it will take time and it's not my priority
 ## What's the current speedrun record?
-- Normal version: 43.650s [CLASSIFIED#6969]
-- Speedrunnable version:6.260s [CLASSIFIED#6969] 
+- Normal version (v0.0.6-beta): 43.650s [CLASSIFIED#6969]
+- Speedrunnable version (v0.0.6-beta): 6.260s [CLASSIFIED#6969] 
+## Can I redistribute your work?
+Yes, as long as you give apropriate credit (a link to this repo).
+## How many levels will there be?
+I don't exactly know how many, but there will be 30 or more levels.
