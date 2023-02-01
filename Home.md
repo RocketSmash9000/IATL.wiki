@@ -1,6 +1,6 @@
 # Welcome to the IATL wiki!
 ## Bugs that will never get fixed
-Every bug that has to do with balls noclipping and weird gravity behavior is totally intended. Don't report them.
+Every bug that has to do with balls noclipping and weird gravity behavior is totally intended. Don't report them. For example, the unprotected corner bug is one of them
 ## How to move?
 WASD to move around
 
