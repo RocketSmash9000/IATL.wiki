@@ -7,3 +7,5 @@
 # Advanced controls
 * Shift + Q/E to rotate in increments of 45º
 * The ball can easily noclip through walls
+* Numpad enter to go to the credits
+* Press R to reset the level if you messed up (doesn't reset timer)
