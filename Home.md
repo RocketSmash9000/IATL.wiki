@@ -12,7 +12,7 @@ Yes. Now stop asking.
 ## Can I have mod?
 No.
 ## Will this game be available to play in Android/iPhone?
-Probably yes, but it will take time and it's not my priority
+Probably not.
 ## What's the current speedrun record?
 - Normal version (v0.0.6-beta): 43.650s [CLASSIFIED#6969]
 - Speedrunnable version (v0.0.6-beta): 6.260s [CLASSIFIED#6969] 
