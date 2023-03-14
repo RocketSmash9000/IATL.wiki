@@ -20,4 +20,4 @@ Yes, as long as you give apropriate credit (a link to this repo).
 ## Can your game support MacOS or Linux?
 [Yes.](https://rocketsmash.itch.io/iatl)
 ## My OS of choice is telling me the game might have virus. Is your game a virus?
-It is not. What I do is export the game to the specific OS, then I upload it directly to GitHub/itch.io. It does not contain malicious software at all. If you think it may be dangerous, run a scan on it, or direcly run it in a virtual machine (the internet should be disconnected for more security). You do you
+It is not. What I do is exporting the game to the specific OS, and then uploading it directly to GitHub/itch.io. It does not contain malicious software at all. If you think it may be dangerous, run a scan on it, or direcly run it in a virtual machine (the internet should be disconnected for more security). You do you
